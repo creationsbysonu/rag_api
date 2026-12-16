@@ -1,0 +1,36 @@
+Palm Mind AI — Frequently Asked Questions
+==========================================
+
+About the company
+-----------------
+Palm Mind AI is an applied artificial intelligence company. Our engineering team builds
+retrieval-augmented assistants, document automation pipelines and forecasting models for
+enterprise customers. The main office is in Bengaluru, Karnataka, and the team works in a
+hybrid model: four days a week from the office and one day remotely.
+
+AI/ML internship
+----------------
+The AI/ML internship lasts six months and starts with a two-week onboarding sprint covering
+Python, FastAPI and evaluation practices. Interns join a pod of three engineers and own a
+production-facing component by the end of the first month.
+
+Working hours are 10:00 to 18:00 IST, Monday to Friday. The stipend is paid on the first
+working day of every month. Interns receive a learning budget of INR 15,000 per quarter for
+books, courses and conferences.
+
+Interview process
+-----------------
+The process has three stages: a 30-minute screening call, a 90-minute technical interview
+and a 30-minute conversation with the hiring manager. Interviews are currently conducted
+over Google Meet. Candidates should keep a government-issued photo ID ready for
+verification.
+
+Onboarding documents
+--------------------
+Candidates who accept an offer must submit a college ID card, a government photo ID, the
+latest transcript and two passport-size photographs before the start date.
+
+Contact
+-------
+For application questions, write to hr@palmmind.com. For technical questions about this
+backend task, write to the engineering team at engineering@palmmind.com.
